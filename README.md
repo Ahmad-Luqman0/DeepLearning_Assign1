@@ -1,6 +1,6 @@
 # Facial Expression Recognition using VGG16
 
-## 📘 Overview
+## Overview
 This repository contains the implementation of **Assignment 1** for the **Deep Learning (CS452)** course at **NUCES FAST Islamabad**.  
 The goal of this assignment is to recognize **facial expressions** and predict **valence** and **arousal** values using **Convolutional Neural Networks (CNNs)**.
 
@@ -8,7 +8,7 @@ The task explores **affective computing**, where human emotions are quantified u
 
 ---
 
-## 🧠 Dataset
+## Dataset
 The dataset contains cropped facial images (224×224 RGB) and accompanying annotations:
 - **Expression labels (0–7)**  
   - 0: Neutral  
@@ -28,7 +28,7 @@ You can access the dataset using your FAST email ID via:
 
 ---
 
-## 🧩 Model Architecture
+## Model Architecture
 This implementation uses **VGG16** as the baseline CNN architecture for emotion classification and continuous regression tasks.  
 The notebook includes:
 - Feature extraction using pretrained **VGG16**
@@ -41,7 +41,7 @@ Other architectures such as **ResNet** or **MobileNet** may also be compared as 
 
 ---
 
-## ⚙️ Training Details
+## Training Details
 - **Input size:** 224×224 RGB images  
 - **Batch size:** 32  
 - **Optimizer:** Adam  
@@ -53,7 +53,7 @@ Other architectures such as **ResNet** or **MobileNet** may also be compared as 
 
 ---
 
-## 📈 Evaluation Metrics
+## Evaluation Metrics
 ### *Categorical (Emotion Classification)*
 | Metric | Description |
 |--------|-------------|
@@ -73,7 +73,7 @@ Other architectures such as **ResNet** or **MobileNet** may also be compared as 
 
 ---
 
-## 🧰 Requirements
+## Requirements
 Install the following dependencies before running the notebook:
 ```bash
 pip install tensorflow numpy matplotlib scikit-learn scipy
@@ -81,7 +81,7 @@ pip install tensorflow numpy matplotlib scikit-learn scipy
 
 ---
 
-## 🚀 How to Run
+## How to Run
 1. Clone the repository:
    ```bash
    git clone https://github.com/<your-username>/DL-Assignment1.git
@@ -95,7 +95,7 @@ pip install tensorflow numpy matplotlib scikit-learn scipy
 
 ---
 
-## 📊 Results
+## Results
 The notebook demonstrates:
 - Model training and validation curves (loss and accuracy vs epochs)  
 - Evaluation metrics comparison  
@@ -104,14 +104,13 @@ The notebook demonstrates:
 
 ---
 
-## 🧑‍💻 Author
+## Author
 **Name:** Ahmad Luqman  
-**FAST ID:** I222018  
 **Course:** Deep Learning (CS452)  
 **Instructor:** Ma'am Mahnoor Tariq
 
 ---
 
-## 📝 License
+## License
 This project is submitted as part of the coursework for **CS452 - Deep Learning** at **NUCES FAST Islamabad**.  
 All rights reserved © 2025.
